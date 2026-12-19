@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.2.0/preassessment-0.2.0.apk",
-  "sha256": "fc569c188298bd95febf22b73be41ddf93752ae200998e297edf7a5c40788b1f",
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.2.1/preassessment-0.2.1.apk",
+  "sha256": "ad0daf8720a1986ca5830e95a0d6892957ba3dfc7017f8b225ed5954672d5c75",
   "sizeBytes": 183253306,
-  "notes": "First signed release: pre-assessment, dose checker, new design, in-app updates"
+  "notes": "Test update: checks the in-app updater"
 }
