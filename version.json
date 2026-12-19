@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.1",
-  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.2.1/preassessment-0.2.1.apk",
-  "sha256": "ad0daf8720a1986ca5830e95a0d6892957ba3dfc7017f8b225ed5954672d5c75",
-  "sizeBytes": 183253306,
-  "notes": "Test update: checks the in-app updater"
+  "versionCode": 4,
+  "versionName": "0.2.2",
+  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.2.2/preassessment-0.2.2.apk",
+  "sha256": "717b9cdf63667422d0d891bfbd15a3910038200b5e34aa4fb7531caace9ba541",
+  "sizeBytes": 183254610,
+  "notes": "Optional speech models now download only when you choose them; Settings > Manage speech models; faster update check"
 }
