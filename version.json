@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.2",
-  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.2.2/preassessment-0.2.2.apk",
-  "sha256": "717b9cdf63667422d0d891bfbd15a3910038200b5e34aa4fb7531caace9ba541",
-  "sizeBytes": 183254610,
-  "notes": "Optional speech models now download only when you choose them; Settings > Manage speech models; faster update check"
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "url": "https://github.com/mahme05/kunjika-releases/releases/download/v0.3.0/preassessment-0.3.0.apk",
+  "sha256": "2d93b481c2486bc62deb3271215e5e8ba76dea7c97fa4200c3c49c07358d3a03",
+  "sizeBytes": 183281013,
+  "notes": "0.3.0: Doctor/Patient speaker labels on the transcript; clinical terms (medications, doses, conditions, symptoms) found on Review; 'Patient speaks another language' option translates the consult into English; models picked for your phone's RAM and CPU; security fixes."
 }
